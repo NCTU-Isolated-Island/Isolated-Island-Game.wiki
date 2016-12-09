@@ -1,7 +1,7 @@
 SystemManager //單例 提供遊戲系統本身的操作  
-	OperationManager //提供發送系統請求
-		FetchDataResolver //提供擷取系統資料請求
-			void FetchAllVessels() //取得所有上線的船
+	OperationManager //提供發送系統請求  
+		FetchDataResolver //提供擷取系統資料請求  
+			void FetchAllVessels() //取得所有上線的船  
 UserManager //單例 提供取得使用者物件
 	User //使用者 玩家資料的最上層存取點
 		Player //玩家類別
