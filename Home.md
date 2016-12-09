@@ -1,4 +1,4 @@
-SystemManager //單例 提供遊戲系統本身的操作
+SystemManager //單例 提供遊戲系統本身的操作  
 	OperationManager //提供發送系統請求
 		FetchDataResolver //提供擷取系統資料請求
 			void FetchAllVessels() //取得所有上線的船
