@@ -14,12 +14,12 @@ UserManager //單例 提供取得使用者物件
 		*	Vessel //玩家的船  
 			*	Decorations //船上的所有裝飾物  
 			*	OnDecorationChange -event void (int vesselID, Decoration decoration, DataChangeType changeType) //當船上的裝飾物更新時的回調事件  
-			*	OnVesselTransformUpdated -event void (int vesselID, float locationX, float locationY, Quaternion rotation) //當船的位置更新時的回調事件  
+			*	OnVesselTransformUpdated -event void (int vesselID, float locationX, float locationY, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //當船的位置更新時的回調事件  
 			*	OnVesselFullDataUpdated -event void (Vessel vessel) //當船的完整資料補完時的回調事件`
 		*	OperationManager //提供發送玩家請求  
 			*	void CreateCharacter(string nickname, string signature, GroupType groupType) //發送創建角色請求  
 			*	void DrawMaterial() //發送抽素材請求  
-			*	void UpdateVesselTransform(float locationX, float locationZ, UnityEngine.Quaternion rotation) //發送更新船位置的請求  
+			*	void UpdateVesselTransform(float locationX, float locationZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //發送更新船位置的請求  
 		*	OnCreateCharacter -event void (Player player) //當玩家創建角色成功時的回調事件  
 		*	OnDrawMaterial -event void (Item item, int count) //當玩家抽取素材成功時的回調事件  
 		*	OnBindInventory -event void (Inventory inventory) //當玩家的物品欄被組裝到玩家上時的回調事件  
@@ -34,5 +34,5 @@ UserManager //單例 提供取得使用者物件
 VesselManager //單例 儲存所有在線的船物件  
 *	Vessels //所有的船  
 *	OnVesselChange -event void (Vessel vessel, DataChangeType changeType) //當船物件有變化時的回調事件  
-*	OnVesselTransformUpdated -event void (int vesselID, float locationX, float locationY, Quaternion rotation) //當船物件的位置有變化時的回調事件  
+*	OnVesselTransformUpdated -event void (int vesselID, float locationX, float locationY, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //當船物件的位置有變化時的回調事件  
 *	OnVesselDecorationChange -event void (int vesselID, Decoration decoration, DataChangeType changeType) //當船物件上的裝飾有變化時的回調事件  
