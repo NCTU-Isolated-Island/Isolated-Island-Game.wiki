@@ -19,10 +19,10 @@ UserManager //單例 提供取得使用者物件
 		*	OperationManager //提供發送玩家請求  
 			*	void CreateCharacter(string nickname, string signature, GroupType groupType) //發送創建角色請求  
 			*	void DrawMaterial() //發送抽素材請求  
-			*	void AddDecorationToVessel(int materialItemID, float positionX, float positionY, float positionZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //給船加上素材變成裝飾
-			*	void RemoveDecorationFromVessel(int decorationID) //移除船上裝飾
-			*	void UpdateDecorationOnVessel(int decorationID, float positionX, float positionY, float positionZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //更新船上裝飾的位置資訊
-			*	void DrawMaterial() //發送抽素材請求 
+			*	void UpdateVesselTransform(float locationX, float locationZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //更新船的位置資訊  
+			*	void AddDecorationToVessel(int materialItemID, float positionX, float positionY, float positionZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //給船加上素材變成裝飾  
+			*	void RemoveDecorationFromVessel(int decorationID) //移除船上裝飾  
+			*	void UpdateDecorationOnVessel(int decorationID, float positionX, float positionY, float positionZ, float rotationEulerAngleX, float rotationEulerAngleY, float rotationEulerAngleZ) //更新船上裝飾的位置資訊  
 		*	OnCreateCharacter -event void (Player player) //當玩家創建角色成功時的回調事件  
 		*	OnDrawMaterial -event void (Item item, int count) //當玩家抽取素材成功時的回調事件  
 		*	OnBindInventory -event void (Inventory inventory) //當玩家的物品欄被組裝到玩家上時的回調事件  
