@@ -1,0 +1,32 @@
+發送交易請求：
+呼叫在Plyaer上的OperationManager中的void TransactionRequest(int accepterPlayerID)方法
+
+註冊收到交易請求的事件：
+對Player上的事件Action<int> OnTransactionRequest註冊 參數為請求者的PlayerID
+
+發送接受交易請求：
+呼叫在Plyaer上的OperationManager中的void AcceptTransaction(int requesterPlayerID)方法
+
+註冊交易開始的事件：
+對Player上的事件Action<Transaction> OnTransactionStart註冊 參數為開始的交易
+關於Transaction類別請查閱IsolatedIslandGame.Library中的Transaction
+與IsolatedIslandGame.Library.Items中的TransactionItemInfo
+
+更改交易的物品項目：
+呼叫在Plyaer上的OperationManager中的void ChangeTransactionItem(int transactionID, DataChangeType changeType, TransactionItemInfo info)方法
+
+註冊交易的物品項目變化時的事件：
+對該筆交易的事件TransactionItemChangeEventHandler OnTransactionItemChange註冊
+TransactionItemChangeEventHandler的格式為 void TransactionItemChangeEventHandler(int transactionID, int playerID, DataChangeType changeType, TransactionItemInfo info)
+
+確認交易：
+呼叫在Plyaer上的OperationManager中的void ConfirmTransaction(int transactionID)法
+
+註冊確認交易變化時的事件：
+對該筆交易的事件TransactionConfirmedEventHandler onTransactionConfirmed註冊
+TransactionConfirmedEventHandler的格式為 void TransactionConfirmedEventHandler(int transactionID, int playerID)
+其中playerID為確認的那個PlayerID(可能是自己或對方)
+
+註冊交易結束的事件：
+對該筆交易的事件TransactionEndEventHandler onTransactionEnd註冊
+TransactionEndEventHandler的格式為 void TransactionEndEventHandler(int transactionID, bool isSuccessful)
