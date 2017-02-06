@@ -19,13 +19,16 @@
 TransactionItemChangeEventHandler的格式為<pre><code>void TransactionItemChangeEventHandler(int transactionID, int playerID, DataChangeType changeType, TransactionItemInfo info)</code></pre> 
 
 確認交易：
-呼叫在Plyaer上的OperationManager中的<pre><code>void ConfirmTransaction(int transactionID)</code></pre>方法
+呼叫在Plyaer上的OperationManager中的<pre><code>void ChangeTransactionConfirmStatus(int transactionID, bool isConfirmed)</code></pre>方法
 
 註冊確認交易變化時的事件：
-對該筆交易的事件<pre><code>TransactionConfirmedEventHandler onTransactionConfirmed</code></pre>註冊
-TransactionConfirmedEventHandler的格式為<pre><code>void TransactionConfirmedEventHandler(int transactionID, int playerID)</code></pre> 
-其中playerID為確認的那個PlayerID(可能是自己或對方)
+對該筆交易的事件<pre><code>TransactionConfirmStatusChangeEventHandler OnTransactionConfirmStatusChange</code></pre>註冊
+TransactionConfirmStatusChangeEventHandler的格式為<pre><code>void TransactionConfirmStatusChangeEventHandler(int transactionID, int playerID, bool isConfirmed)</code></pre> 
+其中playerID為確認的那個PlayerID(可能是自己或對方) isConfirmed為確認狀態
 
 註冊交易結束的事件：
 對該筆交易的事件<pre><code>TransactionEndEventHandler onTransactionEnd</code></pre>註冊
 TransactionEndEventHandler的格式為<pre><code>void TransactionEndEventHandler(int transactionID, bool isSuccessful)</code></pre> 
+
+取消交易：
+呼叫在Plyaer上的OperationManager中的<pre><code>void CancelTransaction(int transactionID)</code></pre>方法
