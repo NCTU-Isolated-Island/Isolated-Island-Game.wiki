@@ -1,0 +1,196 @@
+SynthesizeSuccessfulSpecificNumberOfTimeQuestRequirement
+	SSSNOT_QuestRequirementCollection
+		QuestRequirementID
+		SpecificSuccessfulNumber
+
+SynthesizeSpecificScoreMaterialQuestRequirement
+	SSSM_QuestRequirementCollection
+		QuestRequirementID
+		SpecificMaterialScore
+
+StayInSpecificOceanQuestRequirement
+	SISO_QuestRequirementCollection
+		QuestRequirementID
+		SpecificOceanType
+
+SendMessageToSpecificNumberDifferentOnlineFriendInTheSameSpecificOceanQuestRequirement
+	SMTSNDOFITSSO_QuestRequirementCollection
+		QuestRequirementID
+		SpecificOceanType
+		SpecificFriendNumber
+
+*SendMaterialToIslandSpecificNumberOfTimeQuestRequirement
+	SMTISNOT_QuestRequirementCollection
+		QuestRequirementID
+		SpecificNumberOfTime
+
+ScanSpecificQR_CodeQuestRequirement
+	SSQRC_QuestRequirementCollection
+		QuestRequirementID
+		QR_CodeString
+
+MakeFriendSuccessfulSpecificNumberOfTimeQuestRequirement
+	MFSSNOT_QuestRequirementCollection
+		QuestRequirementID
+		SpecificNumberOfTime
+
+HaveSpecificNumberKindMaterialQuestRequirement
+	HSNKM_QuestRequirementCollection
+		QuestRequirementID
+		SpecificKindNumber
+
+HaveSpecificNumberFriendQuestRequirement
+	HSNF_QuestRequirementCollection
+		QuestRequirementID
+		SpecificFriendNumber
+
+HaveSpecificNumberDecorationOnVesselQuestRequirement
+	HSNDOV_QuestRequirementCollection
+		QuestRequirementID
+		SpecificDecorationNumber
+
+GetSpecificItemQuestRequirement
+	GSI_QuestRequirementCollection
+		QuestRequirementID
+		SpecificItemID
+
+ExistedInSpecificNumberOceanQuestRequirement
+	EISNO_QuestRequirementCollection
+		QuestRequirementID
+		SpecificOceanNumber
+
+CumulativeLoginSpecificDayQuestRequirement
+	CLSD_QuestRequirementCollection
+		QuestRequirementID
+		SpecificDayCount
+
+CollectSpecificNumberBelongingGroupMaterialQuestRequirement
+	CSNBGM_QuestRequirementCollection
+		QuestRequirementID
+		SpecificMaterialNumber
+
+CloseDealWithSpecificNumberDifferentFriendInTheSameSpecificOceanQuestRequirement
+	CDWSNDFITSSO_QuestRequirementCollection
+		QuestRequirementID
+		SpecificOceanType
+		SpecificFriendNumber
+
+CloseDealWithOutlanderQuestRequirement
+	CDWO_QuestRequirementCollection
+		QuestRequirementID
+
+CloseDealSpecificNumberOfTimeQuestRequirement
+	CDSNOT_QuestRequirementCollection
+		QuestRequirementID
+		SpecificNumberOfTime
+
+AddSpecificNumberDecorationToVesselQuestRequirement
+	ASNDTV_QuestRequirementCollection
+		QuestRequirementID
+		SpecificDecorationNumber
+
+
+***
+
+
+
+CumulativeLoginSpecificDayQuestRequirementRecord
+	CLSD_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasAchievedCumulativeLoginDayCount
+
+StayInSpecificOceanQuestRequirementRecord
+	SISO_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasStayedInSpecificOcean
+
+MakeFriendSuccessfulSpecificNumberOfTimeQuestRequirementRecord
+	MFSSNOT_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		SuccessfulCount
+
+CloseDealSpecificNumberOfTimeQuestRequirementRecord
+	CDSNOT_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		CloseDealCount
+
+SendMaterialToIslandSpecificNumberOfTimeQuestRequirementRecord
+	SMTISNOT_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		SendMaterialToIslandCount
+
+ExistedInSpecificNumberOceanQuestRequirementRecord
+	EISNO_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		ExistedOcean
+
+SendMessageToSpecificNumberDifferentOnlineFriendInTheSameSpecificOceanQuestRequirementRecord
+	SMTSNDOFITSSO_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		FriendPlayerID
+
+CloseDealWithSpecificNumberDifferentFriendInTheSameSpecificOceanQuestRequirementRecord
+	CDWSNDFITSSO_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		FriendPlayerID
+
+GetSpecificItemQuestRequirementRecord
+	GSI_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasGottenSpecificItem
+
+CloseDealWithOutlanderQuestRequirementRecord
+	CDWO_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasCloseDealWithOutlander
+
+CollectSpecificNumberBelongingGroupMaterialQuestRequirementRecord
+	CSNBGM_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		MaterialCount
+
+SynthesizeSpecificScoreMaterialQuestRequirementRecord
+	SSSM_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasSynthesizedSpecificScoreMaterial
+
+ScanSpecificQR_CodeQuestRequirementRecord
+	SSQRC_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		HasScannedCorrectQR_Code
+
+HaveSpecificNumberFriendQuestRequirementRecord
+	HSNF_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		FriendCount
+
+SynthesizeSuccessfulSpecificNumberOfTimeQuestRequirementRecord
+	SSSNOT_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		SuccessfulCount
+
+HaveSpecificNumberKindMaterialQuestRequirementRecord
+	HSNKM_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		MaterialKindNumber
+
+AddSpecificNumberDecorationToVesselQuestRequirementRecord
+	ASNDTV_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		AddedDecorationCount
+
+HaveSpecificNumberDecorationOnVesselQuestRequirementRecord
+	HSNDOV_QuestRequirementRecordCollection
+		QuestRequirementRecordID
+		DecorationCount
+***
+
+***
+
+***
+
+***
+
+***
+
+***
